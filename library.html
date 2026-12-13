@@ -32,7 +32,7 @@ nav .brand{display:flex;align-items:center;gap:10px;font-weight:700;text-decorat
 nav .brand svg{width:34px;height:34px;flex:none}
 nav .links{display:flex;gap:22px;font-size:15px}
 nav .links a{text-decoration:none;opacity:.85}nav .links a:hover,nav .links a[aria-current]{opacity:1}
-@media(max-width:640px){nav .links{display:none}}
+nav .menu{display:none;background:none;border:0;padding:10px;margin-right:-10px;cursor:pointer;color:inherit}nav .menu span{display:block;width:24px;height:2px;background:currentColor;border-radius:2px;transition:transform .2s,opacity .2s}nav .menu span+span{margin-top:6px}nav.open .menu span:nth-child(1){transform:translateY(8px) rotate(45deg)}nav.open .menu span:nth-child(2){opacity:0}nav.open .menu span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}@media(max-width:760px){nav .brand span{font-size:15px}nav .menu{display:block}nav .links{display:none;flex-basis:100%;flex-direction:column;gap:0;padding:4px 0 14px;font-size:17px}nav.open .links{display:flex}nav .links a{padding:13px 2px;border-top:1px solid rgba(255,255,255,.12);opacity:1}}
 </style>
 <nav>
   <div class="wrap">
@@ -40,9 +40,17 @@ nav .links a{text-decoration:none;opacity:.85}nav .links a:hover,nav .links a[ar
       <svg viewBox="0 0 800 800" aria-hidden="true"><circle cx="400" cy="400" r="400" fill="#0F2019"/><path d="M585 150 A 305 305 0 1 1 262 128" fill="none" stroke="#E6F0DA" stroke-width="40" stroke-linecap="round"/><path d="M200 100 L 300 105 L 262 185 Z" fill="#E6F0DA"/><path d="M400 160 C 520 215, 575 320, 560 430 C 545 545, 460 620, 400 660 C 340 620, 255 545, 240 430 C 225 320, 280 215, 400 160 Z" fill="#8CC56E"/><path d="M400 640 L 400 215 M400 330 L 470 280 M400 330 L 330 280 M400 430 L 490 370 M400 430 L 310 370" stroke="#0F2019" stroke-width="22" stroke-linecap="round" fill="none"/></svg>
       <span>Sustainability with Krishna</span>
     </a>
-    <div class="links"><a href="./#about">About</a><a href="./#topics">Topics</a><a href="./#library">Research</a><a href="library.html" aria-current="page">Library</a><a href="./#follow">Follow</a></div>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="navlinks" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <div class="links" id="navlinks"><a href="./#about">About</a><a href="./#topics">Topics</a><a href="./#library">Research</a><a href="library.html" aria-current="page">Library</a><a href="./#follow">Follow</a></div>
   </div>
 </nav>
+<script>
+{const n=document.querySelector('nav'),b=n.querySelector('.menu');
+const set=o=>{n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu')};
+b.addEventListener('click',()=>set(!n.classList.contains('open')));
+n.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>set(false)));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});}
+</script>
 
 <style>
 header{background:var(--deep);color:var(--cream)}

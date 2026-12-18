@@ -47,7 +47,7 @@ nav .menu{display:none;background:none;border:0;padding:10px;margin-right:-10px;
       <span>Sustainability with Krishna</span>
     </a>
     <button class="menu" type="button" aria-expanded="false" aria-controls="navlinks" aria-label="Open menu"><span></span><span></span><span></span></button>
-    <div class="links" id="navlinks"><a href="#about">About</a><a href="#topics">Topics</a><a href="#foundations">Foundations</a><a href="#library">Research</a><a href="library.html">Library</a><a href="#follow">Follow</a></div>
+    <div class="links" id="navlinks"><a href="#about">About</a><a href="#topics">Topics</a><a href="library.html">Research library</a><a href="#follow">Get involved</a></div>
   </div>
 </nav>
 <script>
@@ -112,6 +112,14 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});}
 #about p{color:var(--soft);max-width:38em}
 #about p:first-of-type{color:var(--ink);font-size:20px}
 @media(max-width:820px){#about .wrap{grid-template-columns:1fr}}
+#about .what{margin-top:clamp(48px,6vw,80px);padding-top:clamp(40px,5vw,64px);border-top:1px solid var(--line);align-items:center}
+#about .what p:first-of-type{color:var(--ink)}
+#about .what svg{display:block;width:100%;max-width:420px;margin:0 auto;height:auto}
+#about h3{font-size:clamp(26px,3vw,36px)}
+#about .matter{display:block;margin-top:clamp(40px,5vw,64px)}
+#about .matter ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:24px 36px}
+#about .matter li{border-top:3px solid var(--leaf);padding-top:14px;color:var(--soft);font-size:16px}
+#about .matter b{display:block;color:var(--ink);font-size:19px;margin-bottom:4px}
 </style>
 <section id="about" class="band">
   <div class="wrap">
@@ -128,6 +136,27 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});}
       <p>Sustainability can feel huge and complicated. My aim is to turn research into short, clear ideas that people can use at home, at work and in their communities, wherever they live.</p>
       <p>Every piece of content draws on peer-reviewed research and trusted government sources, and the sources are always shared. You will also find Māori and Bhutanese perspectives on caring for people and the planet.</p>
     </div>
+  </div>
+  <div class="wrap what">
+    <svg viewBox="0 0 420 420" role="img" aria-label="Three circles, one inside another: the economy sits inside society, and society sits inside nature">
+      <circle cx="210" cy="210" r="204" fill="#2F7A43"/><circle cx="210" cy="252" r="146" fill="#8CC56E"/><circle cx="210" cy="294" r="86" fill="#F2A81D"/>
+      <g text-anchor="middle" font-family="DM Sans,system-ui,sans-serif" font-weight="700" font-size="25"><text x="210" y="66" fill="#fff">Nature</text><text x="210" y="164" fill="#0F2019">Society</text><text x="210" y="302" fill="#1A1306">Economy</text></g>
+    </svg>
+    <div>
+      <h3>What sustainability is</h3>
+      <p>Sustainability means living well today without taking away the chance for others to live well tomorrow. The idea became widely known in 1987, when the United Nations report <a href="https://digitallibrary.un.org/record/139811">Our Common Future</a> described development that meets today's needs while protecting the ability of future generations to meet theirs.</p>
+      <p>It is often reduced to recycling or climate change, but it is much wider than that. The economy depends on healthy communities, and communities depend on clean air, fresh water, living soil and a stable climate. Looking after one while harming the others does not last.</p>
+      <p>It is also something we keep practising, not a finish line. People will disagree on the best path, and talking about it openly is part of getting there.</p>
+    </div>
+  </div>
+  <div class="wrap matter">
+    <h3>Why it matters</h3>
+    <ul>
+      <li><b>Nature has limits</b>Food, water and shelter all come from living systems. Push them too far and the damage can be slow, costly or impossible to undo.</li>
+      <li><b>It is about fairness</b>Those who do the least harm are often hit first and hardest. Children and people not yet born have no say at all, so we have to think of them.</li>
+      <li><b>It makes life better now</b>Cleaner air, safer streets, healthier food and stronger communities are benefits we can enjoy today.</li>
+      <li><b>Acting early keeps choices open</b>Preventing a problem is usually easier than repairing it. The longer we wait, the fewer options we leave for those who come after us.</li>
+    </ul>
   </div>
 </section>
 
@@ -149,40 +178,14 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});}
 </section>
 
 <style>
-#foundations .wrap>p{color:var(--soft);max-width:40em;margin-bottom:32px}
-#foundations ol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:0 40px}
-#foundations li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:18px 0;border-top:1px solid var(--line)}
-#foundations li b{font-size:18px}
-#foundations li i{font-style:normal;color:var(--soft);font-size:15px;grid-column:1/-1}
-#foundations li em{font-style:normal;font-size:14px;color:light-dark(#2F7A43,#8CC56E);font-weight:700;align-self:center}
-</style>
-<section id="foundations" class="band">
-  <div class="wrap">
-    <h2>Built on solid research</h2>
-    <p>The channel draws on the frameworks taught in sustainability programmes around the world. Here are some of the key ideas behind the content.</p>
-    <ol id="refList"></ol>
-  </div>
-</section>
-
-<style>
-#library{background:light-dark(#E9EFE2,#13281F)}
-#library .wrap>p{color:var(--soft);max-width:42em;margin-bottom:28px}
-#library .groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:24px}
-#library .group{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px}
-#library h3{font-size:20px;margin-bottom:12px}
-#library ul{list-style:none;padding:0;margin:0}
-#library li{padding:14px 0;border-top:1px solid var(--line)}
-#library li:first-child{border-top:0;padding-top:4px}
-#library li a{font-weight:700;color:var(--ink);text-decoration-color:var(--leaf);text-underline-offset:3px}
-#library li a:hover{text-decoration-thickness:2px}
-#library .cite{display:block;font-size:14px;color:light-dark(#2F7A43,#8CC56E);margin:4px 0 6px}
-#library .why{display:block;font-size:15px;color:var(--soft)}
+#library .wrap{display:flex;flex-wrap:wrap;gap:20px 48px;align-items:center;justify-content:space-between}
+#library h2{margin-bottom:.25em}#library p{margin:0;color:var(--soft);max-width:38em}
+#library .btn{background:var(--gold);color:#1A1306}
 </style>
 <section id="library" class="band">
   <div class="wrap">
-    <h2>Key research papers</h2>
-    <p>Peer-reviewed papers and key books from my Master of Sustainable Practice. Every title links to its original source: the journal, the publisher or a library record. Books can often be borrowed from a university or public library. You can also browse the full <a href="library.html">resource library</a>.</p>
-    <div class="groups" id="libGroups"></div>
+    <div><h2>See the research for yourself</h2><p>All 116 papers, books and reports I have used are in one place, sorted by topic.</p></div>
+    <a class="btn" href="library.html">Open the research library</a>
   </div>
 </section>
 
@@ -198,8 +201,27 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});}
 #follow .list span{font-size:15px;color:#3F5248}
 #follow .list .go{font-weight:700;color:#163024}
 @media(max-width:820px){#follow .wrap{grid-template-columns:1fr}}
+#follow .voice{background:var(--deep);color:var(--cream);border-radius:24px;padding:clamp(28px,5vw,64px);margin-bottom:clamp(40px,6vw,72px);align-items:start}
+#follow .voice h2{font-size:clamp(34px,5vw,60px);margin:0;text-wrap:balance}
+#follow .voice h2 em{font-style:normal;color:var(--gold)}
+#follow .voice p{margin:0 0 1em;color:#D7E4CC;font-size:18px;max-width:34em}#follow .voice p:last-child{margin:0}
+#follow .ways{grid-column:1/-1;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:24px 36px}
+#follow .ways li{border-top:2px solid #8CC56E;padding-top:14px;color:#D7E4CC;font-size:16px}
+#follow .ways b{display:block;font-size:20px;color:var(--cream);margin-bottom:4px}
 </style>
 <section id="follow" class="band">
+  <div class="wrap voice">
+    <h2>Change needs <em>your voice</em></h2>
+    <div>
+      <p>Big initiatives are made of individual contributions. A council plan, a workplace policy or a community project only works when people take part in it, question it and make it their own.</p>
+      <p>Your opinion matters as much as your actions. You do not need to be an expert. You know your street, your bus route and your whānau better than any report does, and that knowledge is what makes good ideas work in real life.</p>
+    </div>
+    <ul class="ways">
+      <li><b>Act</b>Pick one thing you can change this week. When people around you see it, it starts to feel normal, and others join in.</li>
+      <li><b>Speak up</b>Share your view when your council, school or workplace asks for it, and when they forget to ask.</li>
+      <li><b>Bring others in</b>Talk with family, neighbours and workmates. Listen to those who see it differently, because they often spot what others miss.</li>
+    </ul>
+  </div>
   <div class="wrap">
     <div>
       <h2>Join the journey</h2>
@@ -246,50 +268,6 @@ const topics=[
   '<path d="M26 40 C 16 33, 12 26, 16 19 C 19 14, 24 15, 26 19 C 28 15, 33 14, 36 19 C 40 26, 36 33, 26 40 Z" fill="#8CC56E"/><circle cx="26" cy="25" r="4" fill="#F2A81D"/>']
 ];
 document.getElementById('topicGrid').innerHTML=topics.map(([t,p,d])=>`<article>${icon(d)}<div><h3>${t}</h3><p>${p}</p></div></article>`).join('');
-
-const refs=[
- ["Planetary boundaries","The nine Earth-system limits that keep the planet in a safe operating space for humanity.","Rockström et al., 2009"],
- ["Doughnut economics","Meeting everyone's needs without overshooting the planet's ecological ceiling.","Raworth, 2017"],
- ["Leverage points","Where to intervene in a system to create the deepest, longest-lasting change.","Meadows, 1999"],
- ["Pro-environmental behaviour","Why people act, or don't act, for the environment, and the barriers in between.","Kollmuss and Agyeman, 2002"],
- ["Encouraging behaviour change","Which interventions actually work to encourage sustainable choices.","Abrahamse, 2019"],
- ["The circular economy","Designing waste out of the system by keeping products and materials in use.","Life-cycle assessment literature"],
- ["UN Sustainable Development Goals","Seventeen shared global goals for people, planet and prosperity by 2030.","United Nations, 2015"],
- ["Emissions reduction in Aotearoa","New Zealand's plan for cutting emissions across transport, energy and more.","Ministry for the Environment"]
-];
-document.getElementById('refList').innerHTML=refs.map(([t,d,s])=>`<li><b>${t}</b><em>${s}</em><i>${d}</i></li>`).join('');
-
-const lib=[
- ["Pro-environmental behaviour change",[
-  ["To select effective interventions for pro-environmental behaviour change, we need to consider determinants of behaviour","Van Valkengoed, Abrahamse and Steg (2022), Nature Human Behaviour","Matching an intervention to what actually drives a behaviour makes it far more likely to work.","https://doi.org/10.1038/s41562-022-01473-w"],
-  ["Encouraging pro-environmental behaviour: An integrative review and research agenda","Steg and Vlek (2009), Journal of Environmental Psychology","A widely cited review of what shapes green choices and how to encourage them.","https://doi.org/10.1016/j.jenvp.2008.10.004"],
-  ["Mind the gap: Why do people act environmentally and what are the barriers to pro-environmental behavior?","Kollmuss and Agyeman (2002), Environmental Education Research","Explains why caring about the environment does not always lead to action.","https://doi.org/10.1080/13504620220145401"],
-  ["Evaluating the role of social norms in fostering pro-environmental behaviors","Perry et al. (2021), Frontiers in Environmental Science","How what others do, and approve of, can encourage greener behaviour.","https://doi.org/10.3389/fenvs.2021.620125"],
-  ["Encouraging pro-environmental behaviour: What works, what doesn't, and why","Abrahamse (2019), Academic Press","A practical guide to which behaviour change strategies succeed.","https://shop.elsevier.com/books/encouraging-pro-environmental-behaviour/abrahamse/978-0-12-811359-2"],
-  ["Handbook on Pro-Environmental Behaviour Change","Gatersleben and Murtagh (Eds.) (2023), Edward Elgar Publishing","A broad overview of current research on changing environmental behaviour.","https://doi.org/10.4337/9781800882133"]
- ]],
- ["Sustainable transport",[
-  ["An overview of psychological factors in mobility choices: The impact on pro-environmental behavior","Pellegrini and Tagliabue (2024), Discover Sustainability","The attitudes, habits and norms behind how people choose to travel.","https://doi.org/10.1007/s43621-024-00372-6"],
-  ["Nudging towards sustainable urban mobility: Exploring behavioral interventions for promoting public transit","Aravind, Mishra and Meservy (2024), Transportation Research Part D","How small design changes can encourage more people onto public transport.","https://doi.org/10.1016/j.trd.2024.104130"],
-  ["Defining the psycho-social determinants of public transport use: An integrated theoretical approach","Morley, Milfont and Bond (2025), New Zealand Journal of Psychology, open access","A New Zealand look at the psychological and social drivers of public transport use.","https://doi.org/10.63146/001c.138754"],
-  ["The use of practice theory in transport research","Kent (2022), Transport Reviews","Seeing travel as everyday routines shaped by places, skills and meanings.","https://doi.org/10.1080/01441647.2021.1961918"]
- ]],
- ["Sustainability concepts",[
-  ["An introduction to sustainability: Environmental, social and personal perspectives","Mulligan (2018), 2nd edition, Routledge","A clear introduction to sustainability across environmental, social and personal dimensions.","https://www.routledge.com/An-Introduction-to-Sustainability-Environmental-Social-and-Personal-Perspectives/Mulligan/p/book/9781138698307"],
-  ["Sustainability","Thiele (2016), 2nd edition, Polity Press","Explores the ideas, values and debates at the heart of sustainability.","https://search.worldcat.org/oclc/939994013"],
-  ["Sustainability principles and practice","Robertson (2021), 3rd edition, Routledge","Connects sustainability principles with practical tools for real-world change.","https://doi.org/10.4324/9780429346668"],
-  ["Sustainable development: A contested concept","Jacobs (1999), in Fairness and futurity, Oxford University Press","Why people agree on sustainable development in principle but disagree on what it means.","https://doi.org/10.1093/0198294956.003.0002"],
-  ["Weak sustainability versus strong sustainability","Pelenc, Ballet and Dedeurwaerdere (2015), United Nations","Can natural capital be replaced by human-made capital? Two views compared.","https://sustainabledevelopment.un.org/content/documents/6129123-Pelenc-Weak%20vs%20Strong%20Sustainability.pdf"],
-  ["Sustainability management: Concepts, instruments, and stakeholders","Hahn (2025), 2nd edition, Pearson","How organisations put sustainability into practice.","https://www.pearson.com/en-gb/subject-catalog/p/sustainability-management-concepts-instruments-and-stakeholders/P200000013412/9781292750422"]
- ]],
- ["Global frameworks and policy",[
-  ["A safe operating space for humanity","Rockström et al. (2009), Nature","The original planetary boundaries framework.","https://doi.org/10.1038/461472a"],
-  ["Doughnut economics: Seven ways to think like a 21st-century economist","Raworth (2017), Random House Business","An economic model for meeting human needs within planetary limits.","https://www.penguin.co.uk/books/1107761/doughnut-economics/9781847941398.html"],
-  ["Behavioural instruments in environmental law and policy: Potential and challenges","Shen and Faure (2024), Review of European, Comparative and International Environmental Law","How governments can use behavioural insights in environmental policy.","https://doi.org/10.1111/reel.12541"],
-  ["Transforming our world: The 2030 agenda for sustainable development","United Nations (2015)","The agreement that set out the 17 Sustainable Development Goals.","https://sdgs.un.org/2030agenda"]
- ]]
-];
-document.getElementById('libGroups').innerHTML=lib.map(([g,items])=>`<div class="group"><h3>${g}</h3><ul>${items.map(([t,c,w,u])=>`<li>${u?`<a href="${u}">${t}</a>`:`<b>${t}</b>`}<span class="cite">${c}</span><span class="why">${w}</span></li>`).join('')}</ul></div>`).join('');
 }
 </script>
 <script>document.querySelectorAll('nav .brand').forEach(function(b){['contextmenu','dragstart'].forEach(function(e){b.addEventListener(e,function(v){v.preventDefault()})})})</script>

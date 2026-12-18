@@ -1,6 +1,6 @@
 # Resource library
 
-Every file in this folder appears automatically on the website's Library page:
+Every file in this folder appears automatically under "Shared files" on the Research library page:
 https://sustainabilitywithkrishna.github.io/library.html
 
 ## How to add a resource
@@ -22,4 +22,4 @@ https://sustainabilitywithkrishna.github.io/library.html
 This website is public. Only upload your own work, open-access papers (for example those
 published under a Creative Commons licence), or documents whose licence allows sharing, such as
 most New Zealand government reports. For paywalled journal articles, add a link to the publisher's
-page on the home page instead of uploading the PDF.
+page in `library.html` instead of uploading the PDF.

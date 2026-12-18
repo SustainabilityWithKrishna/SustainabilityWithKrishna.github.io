@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sustainability with Krishna</title>
 <meta name="claude:search" content="A personal website for a sustainability channel, with an illustrated landscape poster, an introduction to its creator, the topics it covers and links to follow on YouTube, Facebook and LinkedIn. It reads like a creator's home page or link hub, set in deep green with leaf and gold accents.">
-<link rel="icon" type="image/svg+xml" href="logo.svg">
+<link rel="icon" type="image/png" href="logo-small.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="description" content="Practical, research-backed sustainability. From Aotearoa to the world.">
 <meta property="og:title" content="Sustainability with Krishna">
@@ -35,7 +35,7 @@ footer .wrap.legal{display:block;margin-top:22px;padding-top:18px;border-top:1px
 nav{position:sticky;top:0;z-index:9;background:var(--deep);color:var(--cream);padding-inline:max(5vw,16px)}
 nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap}
 nav .brand{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;margin-right:auto}
-nav .brand img{width:44px;height:44px;flex:none}
+nav .brand .logo{width:44px;height:44px;flex:none;background:url(logo-small.png) center/contain no-repeat;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 nav .links{display:flex;gap:22px;font-size:15px}
 nav .links a{text-decoration:none;opacity:.85}nav .links a:hover{opacity:1}
 nav .menu{display:none;background:none;border:0;padding:10px;margin-right:-10px;cursor:pointer;color:inherit}nav .menu span{display:block;width:24px;height:2px;background:currentColor;border-radius:2px;transition:transform .2s,opacity .2s}nav .menu span+span{margin-top:6px}nav.open .menu span:nth-child(1){transform:translateY(8px) rotate(45deg)}nav.open .menu span:nth-child(2){opacity:0}nav.open .menu span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}@media(max-width:760px){nav .brand span{font-size:15px}nav .menu{display:block}nav .links{display:none;flex-basis:100%;flex-direction:column;gap:0;padding:4px 0 14px;font-size:17px}nav.open .links{display:flex}nav .links a{padding:13px 2px;border-top:1px solid rgba(255,255,255,.12);opacity:1}}
@@ -43,7 +43,7 @@ nav .menu{display:none;background:none;border:0;padding:10px;margin-right:-10px;
 <nav>
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Sustainability with Krishna, home">
-      <img src="logo.svg" alt="" width="44" height="44">
+      <span class="logo" aria-hidden="true"></span>
       <span>Sustainability with Krishna</span>
     </a>
     <button class="menu" type="button" aria-expanded="false" aria-controls="navlinks" aria-label="Open menu"><span></span><span></span><span></span></button>
@@ -224,7 +224,7 @@ footer b{color:var(--cream)}
     <div>Made in Ōtautahi Christchurch, Aotearoa New Zealand</div>
   </div>
   <div class="wrap legal">
-    <p><b>Copyright and disclaimer.</b> Original content &copy; 2026 Krishna Adhikari, Sustainability with Krishna. All rights reserved. The Sustainability with Krishna logo is &copy; 2026 Krishna Adhikari and may not be copied, changed or reused without written permission. Books, papers, reports and images mentioned on this site remain the copyright of their authors and publishers. They are cited and linked to their original sources for education and commentary only. No copyrighted files are hosted here without permission or an open licence that allows it. Content is for general information and is not professional, legal or financial advice. If you hold the rights to any material and have a concern, please message me through the <a href="https://www.facebook.com/SustainabilityWithKrishna">Facebook</a> or <a href="https://www.linkedin.com/company/sustainabilitywithkrishna">LinkedIn</a> page and it will be reviewed and removed promptly if needed.</p>
+    <p><b>Copyright and disclaimer.</b> Original content &copy; 2026 Krishna Adhikari, Sustainability with Krishna. All rights reserved. <b>Logo:</b> the Sustainability with Krishna logo is &copy; 2026 Krishna Adhikari and is for use only on the Sustainability with Krishna website and social media pages. Please do not copy, screenshot, download, change or reuse it without written permission from Krishna Adhikari. To ask, message me through the Facebook or LinkedIn page. Books, papers, reports and images mentioned on this site remain the copyright of their authors and publishers. They are cited and linked to their original sources for education and commentary only. No copyrighted files are hosted here without permission or an open licence that allows it. Content is for general information and is not professional, legal or financial advice. If you hold the rights to any material and have a concern, please message me through the <a href="https://www.facebook.com/SustainabilityWithKrishna">Facebook</a> or <a href="https://www.linkedin.com/company/sustainabilitywithkrishna">LinkedIn</a> page and it will be reviewed and removed promptly if needed.</p>
   </div>
 </footer>
 
@@ -292,5 +292,6 @@ const lib=[
 document.getElementById('libGroups').innerHTML=lib.map(([g,items])=>`<div class="group"><h3>${g}</h3><ul>${items.map(([t,c,w,u])=>`<li>${u?`<a href="${u}">${t}</a>`:`<b>${t}</b>`}<span class="cite">${c}</span><span class="why">${w}</span></li>`).join('')}</ul></div>`).join('');
 }
 </script>
+<script>document.querySelectorAll('nav .brand').forEach(function(b){['contextmenu','dragstart'].forEach(function(e){b.addEventListener(e,function(v){v.preventDefault()})})})</script>
 </body>
 </html>

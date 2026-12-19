@@ -72,7 +72,7 @@ header p{color:#D7E4CC;max-width:40em;font-size:clamp(17px,1.5vw,19px);margin:0}
       <input id="q" type="search" placeholder="Search by title, author or topic" aria-label="Search the library">
       <div class="chips" id="chips" role="group" aria-label="Filter by access"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="free" aria-pressed="false">Free to read</button></div>
     </div>
-    <p class="count" id="count" aria-live="polite">116 sources</p>
+    <p class="count" id="count" aria-live="polite">117 sources</p>
   </div>
 </header>
 
@@ -103,6 +103,8 @@ main li a:hover{text-decoration-thickness:2px}
 [hidden]{display:none!important}
 .state{background:var(--card);border:1px dashed var(--line);border-radius:16px;padding:32px;text-align:center;color:var(--soft)}
 #files li{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}
+#request{border:1px solid var(--line);border-left:5px solid var(--leaf);background:var(--card);border-radius:16px;padding:clamp(22px,3vw,36px);margin-bottom:clamp(32px,5vw,56px);scroll-margin-top:84px}
+#request p{max-width:44em;margin:0 0 1em}#request p:last-child{margin:0}
 #rights{background:light-dark(#E9EFE2,#13281F);border-radius:16px;padding:clamp(22px,3vw,36px)}
 #rights dl{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:20px 32px}
 #rights dt{font-weight:700}#rights dd{margin:4px 0 0;color:var(--soft);font-size:15px}
@@ -126,6 +128,7 @@ main li a:hover{text-decoration-thickness:2px}
     </section>
     <div class="state" id="none" hidden>No sources match your search.</div>
 <section class="group" id="pro-environmental-behaviour-change"><h2>Pro-environmental behaviour change</h2><ul>
+<li data-a="req"><b>Examination of transport strategic documents to encourage pro-environmental travel behaviour in Ōtautahi Christchurch, Aotearoa New Zealand: A deductive, theory-informed qualitative document analysis</b><span class="cite">Adhikari (2026), Master of Sustainable Practice dissertation, Ara Institute of Canterbury</span><span class="why">My own research, on pro-environmental travel behaviour in Christchurch.</span><span class="foot"><span class="tag req">Available on request</span><a class="src" href="#request">How to request a copy</a></span></li>
 <li data-a="pub"><a href="https://doi.org/10.1038/s41562-022-01473-w">To select effective interventions for pro-environmental behaviour change, we need to consider determinants of behaviour</a><span class="cite">Van Valkengoed, Abrahamse and Steg (2022), Nature Human Behaviour</span><span class="why">Matching an intervention to what actually drives a behaviour makes it far more likely to work.</span><span class="foot"><span class="tag pub">Publisher or library page</span><a class="src" href="https://doi.org/10.1038/s41562-022-01473-w" tabindex="-1" aria-hidden="true">doi.org/10.1038/s41562-022-01473-w</a></span></li>
 <li data-a="pub"><a href="https://doi.org/10.1016/j.jenvp.2008.10.004">Encouraging pro-environmental behaviour: An integrative review and research agenda</a><span class="cite">Steg and Vlek (2009), Journal of Environmental Psychology</span><span class="why">A widely cited review of what shapes green choices and how to encourage them.</span><span class="foot"><span class="tag pub">Publisher or library page</span><a class="src" href="https://doi.org/10.1016/j.jenvp.2008.10.004" tabindex="-1" aria-hidden="true">doi.org/10.1016/j.jenvp.2008.10.004</a></span></li>
 <li data-a="cc"><a href="https://doi.org/10.3389/fenvs.2021.620125">Evaluating the role of social norms in fostering pro-environmental behaviors</a><span class="cite">Perry et al. (2021), Frontiers in Environmental Science</span><span class="why">How what others do, and approve of, can encourage greener behaviour.</span><span class="foot"><span class="tag cc">Open licence (CC BY 4.0)</span><a class="src" href="https://doi.org/10.3389/fenvs.2021.620125" tabindex="-1" aria-hidden="true">doi.org/10.3389/fenvs.2021.620125</a></span></li>
@@ -257,6 +260,11 @@ main li a:hover{text-decoration-thickness:2px}
 </ul></section>
 
     <section class="group" id="files" hidden><h2>Shared files</h2><ul></ul></section>
+    <section id="request">
+      <h2>Read my dissertation</h2>
+      <p>My master's research looked at how Christchurch's transport strategies encourage pro-environmental travel behaviour, which is one part of the wider sustainability picture. The full text is not published here.</p>
+      <p>If you would like to read it, please ask me in writing. Send a message through my <a href="https://www.facebook.com/SustainabilityWithKrishna">Facebook</a> or <a href="https://www.linkedin.com/company/sustainabilitywithkrishna">LinkedIn</a> page with your name and why you are interested. I will consider each request and reply to you there.</p>
+    </section>
     <section id="rights">
       <h2>How I respect copyright</h2>
       <p class="lead">I credit every author and link to the source itself. The short notes are my own words, not text copied from the publication. The label on each source tells you what to expect:</p>
@@ -264,6 +272,7 @@ main li a:hover{text-decoration-thickness:2px}
         <div><dt>Open licence</dt><dd>The authors allow sharing under the Creative Commons licence shown. Please credit them and follow its terms.</dd></div>
         <div><dt>Free to read</dt><dd>You can read it online at no cost. That does not mean it is free to copy, so check the terms on the page.</dd></div>
         <div><dt>Publisher or library page</dt><dd>All rights belong to the publisher or author. You may need to buy, borrow or log in to read it all.</dd></div>
+        <div><dt>Available on request</dt><dd>The full text is not online. Please <a href="#request">ask me in writing</a> if you would like to read it.</dd></div>
         <div><dt>Original page offline</dt><dd>The page I used is no longer available, so the full reference is given for you to look it up.</dd></div>
       </dl>
     </section>

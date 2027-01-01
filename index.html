@@ -195,11 +195,16 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});}
 #library .wrap{display:flex;flex-wrap:wrap;gap:20px 48px;align-items:center;justify-content:space-between}
 #library h2{margin-bottom:.25em}#library p{margin:0;color:var(--soft);max-width:38em}
 #library .btn{background:var(--gold);color:#1A1306}
+#library .wrap+.wrap{margin-top:36px;padding-top:36px;border-top:1px solid var(--line)}#library .wrap+.wrap>div{flex:1 1 300px}#library .wrap+.wrap h2{font-size:clamp(28px,3vw,36px);text-wrap:balance}
 </style>
 <section id="library" class="band">
   <div class="wrap">
     <div><h2>Explore the evidence</h2><p>All 117 papers, books and reports I have used are in one place, sorted by topic.</p></div>
     <a class="btn" href="library.html">Open the research library</a>
+  </div>
+  <div class="wrap">
+    <div><h2>Why do we care about the environment but not act?</h2><p>My first article: five reasons we get stuck, and five things that help.</p></div>
+    <a class="btn" href="why-we-care-but-dont-act.html">Read the article</a>
   </div>
 </section>
 

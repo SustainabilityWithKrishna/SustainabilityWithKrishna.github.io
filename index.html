@@ -21,10 +21,10 @@ h2{font-size:clamp(30px,4.2vw,46px)}
 a{color:inherit}
 .band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none}
-.btn:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-footer .wrap.legal{display:block;margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.18);font-size:.82rem;line-height:1.55;opacity:.85}footer .legal p{margin:0;max-width:none}footer .legal a{color:inherit;text-decoration:underline}
+footer .wrap.legal{display:block;margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.18);font-size:.82rem;line-height:1.55;opacity:.85}footer .legal p{margin:0}
 </style>
 </head>
 <body>
@@ -57,7 +57,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});}
 </script>
 
 <style>
-#top{background:var(--deep);color:var(--cream);padding:0;position:relative;overflow:hidden}
+#top{background:var(--deep);color:var(--cream);overflow:hidden}
 #top .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;gap:24px;max-width:1240px;margin:0 auto;padding:clamp(36px,6vw,72px) max(5vw,16px) 0}
 #top h1{font-size:clamp(36px,5.2vw,58px);margin-bottom:.4em}
 #top p{font-size:clamp(17px,1.6vw,20px);color:#D7E4CC;max-width:34em}
@@ -66,7 +66,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});}
 #top .social{display:flex;gap:4px;align-items:center}
 #top .social a{display:grid;place-items:center;width:48px;height:48px;border-radius:12px}
 #top .social a:hover{background:rgba(244,241,228,.14)}
-#top .social svg{display:block;width:38px;height:38px}
+#top .social svg{width:38px;height:38px}
 @media(max-width:480px){#top .cta{gap:12px 6px}#top .cta .btn{padding:0 16px}#top .social{gap:0}#top .social a{width:44px}#top .social svg{width:34px;height:34px}}
 #top .art{align-self:end}
 #top .art svg{display:block;width:100%;height:auto}
@@ -119,8 +119,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});}
 #about p:first-of-type{color:var(--ink);font-size:20px}
 @media(max-width:820px){#about .wrap{grid-template-columns:1fr}}
 #about .what{margin-top:clamp(48px,6vw,80px);padding-top:clamp(40px,5vw,64px);border-top:1px solid var(--line);align-items:center}
-#about .what p:first-of-type{color:var(--ink)}
-#about .what svg{display:block;width:100%;max-width:420px;margin:0 auto;height:auto}
+#about .what svg{width:100%;max-width:420px;margin:0 auto;height:auto}
 #about h3{font-size:clamp(26px,3vw,36px)}
 #about .matter{display:block;margin-top:clamp(40px,5vw,64px)}
 #about .matter ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:24px 36px}
@@ -146,11 +145,10 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});}
   <div class="wrap what">
     <svg viewBox="0 0 420 420" role="img" aria-label="Three circles, one inside another: the economy sits inside society, and society sits inside nature">
       <circle cx="210" cy="210" r="204" fill="#2F7A43"/><circle cx="210" cy="252" r="146" fill="#8CC56E"/><circle cx="210" cy="294" r="86" fill="#F2A81D"/>
-      <g text-anchor="middle" font-family="DM Sans,system-ui,sans-serif" font-weight="700" font-size="25"><text x="210" y="66" fill="#fff">Nature</text><text x="210" y="164" fill="#0F2019">Society</text><text x="210" y="302" fill="#1A1306">Economy</text></g>
+      <g text-anchor="middle" font-weight="700" font-size="25"><text x="210" y="66" fill="#fff">Nature</text><text x="210" y="164" fill="#0F2019">Society</text><text x="210" y="302" fill="#1A1306">Economy</text></g>
     </svg>
     <div>
-      <h3>What is sustainability?
-      </h3>
+      <h3>What is sustainability?</h3>
       <p>Sustainability means living well today without taking away the chance for others to live well tomorrow. The idea became widely known in 1987, when the United Nations report <a href="https://digitallibrary.un.org/record/139811">Our Common Future</a> described development that meets today's needs while protecting the ability of future generations to meet theirs.</p>
       <p>It is often reduced to recycling or climate change, but it is much wider than that. The economy depends on healthy communities, and communities depend on clean air, fresh water, living soil and a stable climate. Looking after one while harming the others does not last.</p>
       <p>It is also something we keep practising, not a finish line. People will disagree on the best path, and talking about it openly is part of getting there.</p>
@@ -221,7 +219,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});}
 #follow .mail .btn{background:var(--deep);color:#F4F1E4;min-height:54px;padding:0 28px;font-size:18px;margin-top:8px}
 #follow .mail .btn:hover{background:var(--deep2)}
 #follow .mail .btn:focus-visible{outline-color:#163024}
-#follow .mail svg{display:block;width:100%;height:auto;max-width:300px;margin:0 auto}
+#follow .mail svg{width:100%;height:auto;max-width:300px;margin:0 auto}
 @media(max-width:820px){#follow .mail{grid-template-columns:1fr}#follow .mail svg{max-width:190px;order:-1;margin:0}}
 </style>
 <section id="follow" class="band">

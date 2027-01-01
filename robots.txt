@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sustainabilitywithkrishna.github.io/sitemap.xml
